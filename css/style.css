@@ -716,7 +716,12 @@ img {
   .hamburger-btn {
     display: none;
   }
-
+  
+.mobile-nav a {
+  padding: 8px 0;
+  font-size: 0.92rem;
+  white-space: nowrap;
+}
   .mobile-nav {
     max-height: none;
     overflow: visible;
@@ -753,10 +758,6 @@ img {
     border-top: none;
   }
 
-  .mobile-nav .nav-link {
-    padding: 8px 0;
-    font-size: 0.95rem;
-  }
 
   /* Full-width tall Hero Banner */
   .hero-img {
