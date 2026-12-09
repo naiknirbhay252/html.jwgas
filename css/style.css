@@ -931,3 +931,121 @@ img {
     grid-row: 2 / 5;
   }
 }
+/* Adish Marketing Partner Banner (Dealership Section) */
+.partner-banner {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background-color: #EEF1F6;
+  border-radius: 16px;
+  padding: 14px 18px;
+  margin: 16px 0 22px;
+}
+
+.partner-banner-logo {
+  width: 68px;
+  height: 68px;
+  border-radius: 14px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.partner-badge-tag {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #475569;
+  margin-bottom: 2px;
+}
+
+.partner-banner-text h3 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1E293B;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.partner-banner-text p {
+  font-size: 0.92rem;
+  color: #475569;
+  margin: 2px 0 0;
+}
+
+/* =========================================
+   Footer Sales & Marketing Partner Sub-Card
+   ========================================= */
+.footer-partner-card {
+  background-color: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 18px;
+  padding: 24px 22px;
+  margin-top: 26px;
+  grid-column: 1 / -1;
+}
+
+.footer-partner-card h3 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin: 0 0 16px;
+}
+
+.footer-partner-pill {
+  display: inline-flex !important;
+  flex-direction: row !important;
+  align-items: center;
+  gap: 16px;
+  background-color: #EEF1F6;
+  border-radius: 16px;
+  padding: 12px 22px 12px 14px;
+  margin-bottom: 18px;
+  max-width: 100%;
+}
+
+.footer-partner-logo {
+  width: 62px !important;
+  max-width: 62px !important;
+  height: 62px !important;
+  border-radius: 14px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.footer-partner-pill-text strong {
+  display: block;
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1E293B;
+  line-height: 1.2;
+}
+
+.footer-partner-pill-text span {
+  display: block;
+  font-size: 0.92rem;
+  color: #475569;
+  margin-top: 2px;
+}
+
+.footer-partner-desc {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #F1F5F9;
+  line-height: 1.55;
+  margin: 0 0 16px;
+}
+
+.footer-partner-contact {
+  font-size: 0.92rem;
+  color: #E2E8F0;
+  margin: 0 0 10px;
+}
+
+.footer-partner-contact:last-child {
+  margin-bottom: 0;
+}
